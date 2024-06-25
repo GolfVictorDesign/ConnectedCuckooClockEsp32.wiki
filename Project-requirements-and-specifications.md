@@ -74,10 +74,17 @@ To cover the system requirements, the system shall have the following architectu
 
 ## Software specifications
 
-The following software specification cover system requirements dans design choices.
+The following software specification cover system requirements and design choices.
 
 * The software shall manage the battery
     * The user shall be warned when battery level goes below 30%
 
+* The software shall connect to WiFi as a station to the local area network.
+    * The SSID and password shall be passed as a configuration 
+
+* The software shall connect to a SNTP server to provide time to the system.
+    * The software shall connect and synchronize to the SNTP server once a day.
+    * The connection to the SNTP server shall be transparent to the user
+        * The synchronization on the SNTP server will happen at 00:00:00 
 
 ## Mechanical specifications
