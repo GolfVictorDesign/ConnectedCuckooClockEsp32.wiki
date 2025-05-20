@@ -19,9 +19,9 @@ The cuckoo clock shall provide the following functionalities:
     * Each hour, while the dancers are in movement, the woodman shall chop its wood for 10 seconds by default
 
 * The cuckoo clock shall be able to operate on batteries.
-	* The system be saving power as far as possible, to maximize the battery charge time interval.
-	* The system shall use lithum batteries to store as much energy as possible
-		* Battery management shall be used to prevent battery failure
+    * The system be saving power as far as possible, to maximize the battery charge time interval.
+    * The system shall use lithium batteries to store as much energy as possible
+        * Battery management shall be used to prevent battery failure
 
 * The cuckoo clock shall have a front display
 	* The front display shall allow visibly in all light conditions
@@ -31,8 +31,8 @@ The cuckoo clock shall provide the following functionalities:
 		* Numeric format
 		* Analog format
 	* Date
-	* Weather forcast view
-		* The weather forcast of the day shall be represented with a pictogram
+	* Weather forecast view
+		* The weather forecast of the day shall be represented with a pictogram
 			* Sun
 			* Partial sun / cloudy
 			* Overcast
@@ -46,16 +46,21 @@ The cuckoo clock shall provide the following functionalities:
 	* The front display shall be lighted with a front-light for low light condition
 		* The front-light intensity shall be inversely proportional to the ambient light  
 
+* An android application shall allow to configure the connected cuckoo clock
+    * The application shall allow the user to setup the Wi-Fi connection data:
+        * SSID
+        * Password
 	
 ## System architecture
 
 To cover the system requirements, the system shall have the following architecture:
 
-* The cuckoo clock shall use 2 to 4 cells lithum batteries
+* The cuckoo clock shall use 2 to 4 cells lithium batteries
     * The cuckoo clock shall allow to charge the batteries without danger
     * The battery charging circuit shall allow voltage balancing
 
 * The cuckoo clock shall have a Wi-Fi connection
+    * The Wi-Fi connection settings shall be configured via a secured Bluetooth interface
     * The Wi-Fi connection shall allow the user configuration
     * The Wi-Fi connection shall allow the date and time update and synchronization
 
